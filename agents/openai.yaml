@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industry PRD Generator"
+  short_description: "Generate industry-aware PRDs from product ideas."
+  default_prompt: "Use $industry-prd-generator to create a PRD for this product idea and target industry."

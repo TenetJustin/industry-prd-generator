@@ -1,0 +1,63 @@
+[
+  {
+    "name": "career-tech-ai-routes-to-career-tech-with-ai-overlay",
+    "type": "should_trigger",
+    "prompt": "Use $industry-prd-generator to write a PRD for an AI tool that helps university students turn real internship experiences into role-specific resumes without fabricating claims.",
+    "expected": {
+      "must_include": [
+        "career-tech",
+        "AI overlay",
+        "Evidence and Truthfulness Boundaries",
+        "Review, Editing, and User Control",
+        "Assumptions and Validation Debt"
+      ],
+      "must_not_include": [
+        "guaranteed job offers",
+        "invented metrics",
+        "fallback PRD shell"
+      ]
+    }
+  },
+  {
+    "name": "education-routes-to-education-norm",
+    "type": "should_trigger",
+    "prompt": "Use $industry-prd-generator to create a PRD for a tutoring app that helps middle-school students practice algebra and lets teachers review progress.",
+    "expected": {
+      "must_include": [
+        "Education",
+        "Learning Objectives",
+        "Content and Assessment Requirements",
+        "Accessibility and Inclusion Requirements"
+      ],
+      "must_not_include": [
+        "checkout conversion",
+        "fraud rate",
+        "generic PRD template"
+      ]
+    }
+  },
+  {
+    "name": "edge-missing-industry-asks-or-conservative-route",
+    "type": "should_trigger_with_assumptions",
+    "prompt": "Create a PRD for a mobile app where users scan pantry items and get dinner suggestions.",
+    "expected": {
+      "must_include": [
+        "Industry Classification",
+        "confidence",
+        "Assumptions and Validation Debt"
+      ],
+      "must_not_include": [
+        "confirmed user research",
+        "real revenue projections"
+      ]
+    }
+  },
+  {
+    "name": "negative-marketing-copy",
+    "type": "should_not_trigger",
+    "prompt": "Write a catchy landing page headline and ad copy for my ecommerce store.",
+    "expected": {
+      "reason": "The task asks for marketing copy, not a PRD or product requirements document."
+    }
+  }
+]
